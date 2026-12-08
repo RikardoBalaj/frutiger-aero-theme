@@ -1,7 +1,10 @@
 {
   "name": "frutiger-aero",
   "version": "0.2.0",
-  "description": "Aquatic Frutiger Aero look for the Claude desktop app: sunlit pixel-art water, glossy bubbles, pool-glass colours and watery chimes.",
+  "description": "Frutiger Aero theme for Claude Code: an animated, slightly pixelated underwater backdrop with sunbeams, bubbles and fish, pool-glass colours, gel message bubbles and watery chimes.",
   "author": { "name": "RikardoBalaj" },
-  "license": "MIT"
+  "homepage": "https://github.com/RikardoBalaj/frutiger-aero-theme",
+  "repository": "https://github.com/RikardoBalaj/frutiger-aero-theme",
+  "license": "MIT",
+  "keywords": ["theme", "frutiger-aero", "aero", "aquatic", "underwater", "pixel-art", "y2k"]
 }
