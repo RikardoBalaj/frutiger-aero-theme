@@ -1,0 +1,7 @@
+{
+  "name": "frutiger-aero",
+  "version": "0.2.0",
+  "description": "Aquatic Frutiger Aero look for the Claude desktop app: sunlit pixel-art water, glossy bubbles, pool-glass colours and watery chimes.",
+  "author": { "name": "RikardoBalaj" },
+  "license": "MIT"
+}
